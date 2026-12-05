@@ -140,3 +140,27 @@ You can also deploy your own instance of OAP, and make your own custom agents (l
 | [Deep Researcher](src/open_deep_research/deep_researcher.py) | `messages` | Optionally asks for clarification, then generates a research brief. A supervisor delegates focused topics to parallel researchers and can request follow-up research. Workers search and compress evidence, and a dedicated model synthesizes the final report. |
 
 Both graphs are available in LangGraph Studio. For programmatic use of Plan and Execute, compile its `builder` with a checkpointer, supply a `thread_id`, and resume the same thread with `Command(resume=True)` to approve the outline or with feedback text to revise it. See the [workflow notebook](examples/graph.ipynb).
+
+## License
+
+MIT License
+
+Copyright (c) 2025 LangChain
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
